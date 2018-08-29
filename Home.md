@@ -2,7 +2,7 @@ Welcome to the AirHttp wiki!
 
 # Distribution
 
-Nuget packages:
+Nuget packages
 
 Full library: [AirHttp](https://www.nuget.org/packages/AirHttp/)
 
