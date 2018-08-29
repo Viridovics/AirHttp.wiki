@@ -13,7 +13,7 @@ Only uri builder: [AirHttp.UriFluentBuilder](https://www.nuget.org/packages/AirH
 * Get
 * Post
 * Head
-* Create custom serialization (IContentProcessor implementation)
+* Create custom serialization (IAirContentProcessor implementation)
 TODO
 
 ## Classes and interfaces
