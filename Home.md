@@ -19,3 +19,4 @@ TODO
 ## Classes and interfaces
 
 * [HttpClient](https://github.com/Viridovics/AirHttp/wiki/HttpClient)
+* [IAirContentProcessor](https://github.com/Viridovics/AirHttp/wiki/IAirContentProcessor)
