@@ -1,3 +1,11 @@
-It's main part of library.
+# Description
+HttpClient provides methods for working with REST. This class supports GET, POST, PUT, DELETE, HEAD, PATCH methods. All methods have two version: sync and async.
 
-TODO
+## Initialization
+For creation HttpClient you need filling required parameter _[IAirContentProcessor](https://github.com/Viridovics/AirHttp/wiki/IAirContentProcessor) contentProcessor_. 
+
+### Example
+```
+var contentProcessor = new WeakJsonContentProcessor();
+var airClient = new AirHttpClient(contentProcessor);
+```
