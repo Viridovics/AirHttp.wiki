@@ -29,4 +29,4 @@ Features
 
 Features
 * Case insensitive for fields naming
-* May be naming collisions
+* There may be naming collisions
