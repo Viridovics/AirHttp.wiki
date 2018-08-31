@@ -1,5 +1,5 @@
 # Description
-IAirContentProcessor describe behavior of serialization(for request body)/deserialization(for response content) processes and content type.
+IAirContentProcessor describes behavior of serialization(for request body)/deserialization(for response content) processes and content type.
 
 ```
     public interface IAirContentProcessor
