@@ -1,10 +1,10 @@
 # Description
-IAirContentProcessor describes behavior of serialization(for request body)/deserialization(for response content) processes and content type.
+IAirContentProcessor describes behavior of serialization (for request body)/deserialization (for response content) and content type.
 
 ```
     public interface IAirContentProcessor
     {
-        string ContentType { get; } // You can use AirHttp.Protocols.ContentTypes constants for implementation this get method
+        string ContentType { get; } // You can use AirHttp.Protocols.ContentTypes constants for implementation of _ContentType_
 
         T DeserializeObject<T>(string serializedObject);
 
@@ -29,4 +29,4 @@ Features
 
 Features
 * Case insensitive for fields naming
-* There may be naming collisions
+* _Warning_: There may be naming collisions
